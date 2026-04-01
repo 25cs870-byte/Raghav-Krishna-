@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+    <style>
+        body {
+            background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTYcsPigqgF5HvxzSXOfSxMdz4RmNbFqww0A&s");
+            background-repeat: no-repeat;
+            background-size: 100%;
+            font-family: Arial;
+        }
+
+        .card {
+            border: double 3px rgb(127, 136, 255);
+            margin: 50px;
+            padding: 20px;
+        }
+
+        .head {
+            background-color: rgb(142, 127, 255);
+            text-align: center;
+            padding: 20px;
+            color: white;
+        }
+
+        img {
+            height: 40px;
+            width: 40px;
+            border-radius: 30px;
+            float: right;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <div class="head">
+            <img src="https://careerpaathshala.com/wp-content/uploads/2023/06/1-65.jpg">
+            STUDENT REGISTRATION FORM
+        </div>
+
+        <form>
+            <table>
+                <tr>
+                    <td>Name:</td>
+                    <td><input type="text" placeholder="Enter name"></td>
+                </tr>
+
+                <tr>
+                    <td>DOB:</td>
+                    <td><input type="date"></td>
+                </tr>
+
+                <tr>
+                    <td>Gender:</td>
+                    <td>Male <input type="radio" name="gen"></td>
+                    <td>Female <input type="radio" name="gen"></td>
+                </tr>
+
+                <tr>
+                    <td>Preferred Course:</td>
+                    <td>
+                        <select>
+                            <option>CSE</option>
+                            <option>IT</option>
+                            <option>AIML</option>
+                            <option>AIDS</option>
+                        </select>
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </div>
+</body>
+</html>
